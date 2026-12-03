@@ -1,0 +1,37 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Адаптація блоків із попередньої лабораторної під темну тему */
+.dark section,
+.dark .bg-white,
+.dark .bg-slate-50 {
+  background-color: #1e293b !important;
+  color: #f1f5f9 !important;
+  border-color: #334155 !important;
+}
+
+.dark p,
+.dark li,
+.dark span {
+  color: #e2e8f0;
+}
+@layer base {
+  header h1 {
+    font-size: 2rem;
+    font-weight: 800;
+    line-height: 1.2;
+    color: #1d4ed8;
+    margin-bottom: 0.5rem;
+  }
+
+  .dark header h1 {
+    color: #60a5fa;
+  }
+
+  header h2,
+  main h2 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+  }
+}
